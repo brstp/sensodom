@@ -32,3 +32,5 @@ python3 -m http.server 8080
 - **Mellanslag / Enter**: Välj eller avmarkera aktiv punkt (klick på redan valt värde tömmer skalan).
 - **Siffrorna `0`–`6`**: Sätt nivå direkt på fokuserad 7-stegsskala (`0` = Saknas, `6` = Mycket hög).
 - **Backspace / Delete**: Rensa valt värde tillbaka till tomt på fokuserad skala eller EBC-ruta.
+
+## The End
