@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fafaf9">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c1917">
+  <meta name="description" content="Sensodom – Stiladaptivt digitalt bedömningsformulär för öldomare.">
+  <title>Sensodom – Digitalt öldomarprotokoll</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="app-topbar no-print">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="./icon.svg" alt="" class="brand-icon" width="28" height="28">
+        <div>
+          <span class="brand-title">Sensodom</span>
+          <span id="save-status" class="save-status" aria-live="polite">Sparat lokalt</span>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="btn-print-top" class="btn btn-secondary btn-sm" title="Skriv ut eller spara som PDF (A5/A4)">
+          Skriv ut / PDF
+        </button>
+        <button type="button" id="btn-reset-all-top" class="btn btn-ghost btn-sm" title="Nollställ hela bedömningen">
+          Nollställ
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="app-main">
+    <!-- Protokollhuvud -->
+    <section class="card protocol-header" aria-labelledby="protocol-heading">
+      <div class="print-only print-title-row">
+        <h1>SHBF Domarprotokoll · Sensodom</h1>
+      </div>
+      <h2 id="protocol-heading" class="visually-hidden">Protokolluppgifter och ölstil</h2>
+
+      <div class="meta-grid">
+        <div class="field field-style">
+          <label for="style-select">Ölstil / Typdefinition</label>
+          <select id="style-select" class="input"></select>
+        </div>
+        <div class="field field-brew">
+          <label for="meta-brew-id">Brygd nr</label>
+          <input id="meta-brew-id" type="text" inputmode="text" class="input" placeholder="t.ex. 412" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="meta-competition">Tävling / Provning</label>
+          <input id="meta-competition" type="text" class="input" placeholder="t.ex. SM i hembryggd öl">
+        </div>
+        <div class="field">
+          <label for="meta-date">Datum</label>
+          <input id="meta-date" type="date" class="input">
+        </div>
+        <div class="field">
+          <label for="meta-judge">Domare</label>
+          <input id="meta-judge" type="text" class="input" placeholder="Namn / Domar-ID">
+        </div>
+      </div>
+
+      <!-- Kort stilöversikt -->
+      <div id="style-banner" class="style-banner"></div>
+
+      <!-- Val av spår / variant (visas endast för stilar med spår, t.ex. 9D & 10A) -->
+      <div id="track-selector-wrap" class="track-selector-wrap" hidden></div>
+
+      <!-- Utfällbar stilfakta & förväxlingsrisker -->
+      <details id="style-details" class="style-details no-print">
+        <summary>Stilfakta, riktvärden &amp; närliggande stilar</summary>
+        <div id="style-details-body" class="style-details-body"></div>
+      </details>
+    </section>
+
+    <!-- De 8 bedömningsområdena renderas här -->
+    <div id="sections-container" class="sections-stack"></div>
+
+    <!-- 9. Summerat omdöme & Poäng -->
+    <section class="card summary-card" id="summary-section" aria-labelledby="summary-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="summary-heading" class="section-title">Summerat omdöme</h2>
+          <p class="section-subtitle">Överblick av kravuppfyllnad och sammanvägd slutpoäng (0–50)</p>
+        </div>
+      </div>
+
+      <div id="summary-overview" class="summary-overview"></div>
+
+      <div class="score-panel">
+        <div id="rating-categories" class="rating-categories" role="group" aria-label="Poängkategori"></div>
+
+        <div class="score-input-row">
+          <label for="final-score" class="score-label">Slutpoäng (0–50)</label>
+          <div class="score-stepper">
+            <button type="button" id="score-dec" class="btn btn-secondary btn-icon no-print" aria-label="Minska poäng med 1">−</button>
+            <input id="final-score" type="number" min="0" max="50" step="1" inputmode="numeric" class="input score-input" placeholder="—">
+            <span class="score-max">/ 50</span>
+            <button type="button" id="score-inc" class="btn btn-secondary btn-icon no-print" aria-label="Öka poäng med 1">+</button>
+          </div>
+        </div>
+
+        <p id="score-rule-hint" class="editorial-note" hidden></p>
+      </div>
+
+      <div class="field">
+        <label for="overall-comment">Övriga kommentarer och råd till bryggaren</label>
+        <textarea id="overall-comment" class="input textarea" rows="4" placeholder="Sammanfatta styrkor, förbättringsområden och konkreta bryggtekniska råd..."></textarea>
+      </div>
+
+      <div class="footer-actions no-print">
+        <button type="button" id="btn-print-bottom" class="btn btn-primary">Skriv ut / Spara PDF (A5/A4)</button>
+        <button type="button" id="btn-export-json" class="btn btn-secondary">Exportera JSON</button>
+        <button type="button" id="btn-reset-all-bottom" class="btn btn-ghost">Nollställ hela formuläret</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Ångra-notis vid nollställning -->
+  <div id="undo-toast" class="undo-toast no-print" role="status" aria-live="polite" hidden>
+    <span id="undo-message">Återställt.</span>
+    <button type="button" id="btn-undo" class="btn btn-sm btn-undo">Ångra</button>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

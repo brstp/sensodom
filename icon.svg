@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sensodom ikon">
+  <rect width="512" height="512" rx="112" fill="#1c1917"/>
+  <!-- Pint / tasting glass -->
+  <path d="M164 116h184l-22 248c-2 22-20 38-42 38h-56c-22 0-40-16-42-38L164 116z" fill="#d97706"/>
+  <!-- Foam head -->
+  <path d="M164 116h184l-5 54H169l-5-54z" fill="#fafaf9"/>
+  <!-- Glass outline -->
+  <path d="M164 116h184l-22 248c-2 22-20 38-42 38h-56c-22 0-40-16-42-38L164 116z" fill="none" stroke="#fafaf9" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Sensitometry 5-dot scale at bottom -->
+  <circle cx="152" cy="452" r="12" fill="#78716c"/>
+  <circle cx="204" cy="452" r="12" fill="#a8a29e"/>
+  <circle cx="256" cy="452" r="16" fill="#f59e0b" stroke="#fafaf9" stroke-width="5"/>
+  <circle cx="308" cy="452" r="12" fill="#a8a29e"/>
+  <circle cx="360" cy="452" r="12" fill="#78716c"/>
+</svg>

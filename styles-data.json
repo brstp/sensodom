@@ -1,0 +1,2205 @@
+{
+  "meta": {
+    "version": "0.1.0",
+    "project": "Sensodom",
+    "scale": {
+      "steps": 7,
+      "minLabel": "Saknas",
+      "maxLabel": "Mycket hög",
+      "ariaLabels": [
+        "Saknas",
+        "Mycket låg",
+        "Låg",
+        "Låg till medel",
+        "Medel",
+        "Hög",
+        "Mycket hög"
+      ]
+    },
+    "ebcScale": [
+      {
+        "ebc": 4,
+        "name": "Mycket ljust halmgul",
+        "hex": "#F8F398"
+      },
+      {
+        "ebc": 7,
+        "name": "Halmgul",
+        "hex": "#F3DF66"
+      },
+      {
+        "ebc": 10,
+        "name": "Ljust gyllengul",
+        "hex": "#ECC73C"
+      },
+      {
+        "ebc": 14,
+        "name": "Gyllengul",
+        "hex": "#E3AA22"
+      },
+      {
+        "ebc": 18,
+        "name": "Ljust bärnstensfärgad",
+        "hex": "#D88C16"
+      },
+      {
+        "ebc": 24,
+        "name": "Bärnstensfärgad",
+        "hex": "#C86F10"
+      },
+      {
+        "ebc": 30,
+        "name": "Ljust kopparfärgad",
+        "hex": "#B5550E"
+      },
+      {
+        "ebc": 38,
+        "name": "Kopparfärgad",
+        "hex": "#9E3E0D"
+      },
+      {
+        "ebc": 48,
+        "name": "Mörkt koppar / rödbrun",
+        "hex": "#852C0D"
+      },
+      {
+        "ebc": 60,
+        "name": "Brun",
+        "hex": "#6B1F0C"
+      },
+      {
+        "ebc": 75,
+        "name": "Mörkbrun",
+        "hex": "#51160B"
+      },
+      {
+        "ebc": 90,
+        "name": "Mörkt rödsvart",
+        "hex": "#380E08"
+      },
+      {
+        "ebc": 110,
+        "name": "Svart med röd/brun ton",
+        "hex": "#220806"
+      },
+      {
+        "ebc": 140,
+        "name": "Kolsvart",
+        "hex": "#120504"
+      }
+    ],
+    "baselines": {
+      "clarity": "Grundregel: Bör vara klart/blankt. Bör inte vara jästgrumligt eller disigt (om inget annat anges).",
+      "foam": "Grundregel: Bör ha tätt, hållbart skum anpassat till stilens kolsyrenivå.",
+      "technical": "Grundregel: Bryggtekniska felsmaker (DMS, diacetyl, acetaldehyd, oxidation, klorfenol, lösningsmedel, metall, ljusskada, autolys, oönskad syra) = SKA INTE förekomma om inget undantag anges."
+    }
+  },
+  "styles": [
+    {
+      "id": "0",
+      "code": "0",
+      "name": "Fri provning (utan typdefinition)",
+      "isBlank": true,
+      "summary": "Neutralt sensoriskt protokoll utan stilkrav. Används för blindprovning, hembryggarträffar eller experimentöl.",
+      "specs": {
+        "og": "—",
+        "fg": "—",
+        "abv": "—",
+        "ibu": "—",
+        "ebc": "—",
+        "ebcMin": null,
+        "ebcMax": null
+      },
+      "background": "Detta läge följer samma 8 bedömningsrubriker som tävlingsprotokollet men utan stilbundna förväntningar eller kravnivåer.",
+      "examples": [],
+      "comparisons": [],
+      "sections": {
+        "appearance": {
+          "notes": [],
+          "items": [
+            {
+              "id": "clarity",
+              "label": "Klarhet / disighet",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Blank/klar",
+                "Lätt disig",
+                "Köldgrumling",
+                "Opak/grumlig"
+              ]
+            },
+            {
+              "id": "foam",
+              "label": "Skumkrona (höjd & hållbarhet)",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Tätt/krämigt",
+                "Moussigt",
+                "Stor krona",
+                "Tunt/snabbt fallande"
+              ]
+            }
+          ]
+        },
+        "aroma": {
+          "notes": [],
+          "items": [
+            {
+              "id": "malt",
+              "label": "Maltkaraktär",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Brödig",
+                "Karamell/knäck",
+                "Choklad",
+                "Rostad/kaffe"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Humlearom",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Örtig/blommig",
+                "Citrus",
+                "Tropisk frukt",
+                "Kådig/barr"
+              ]
+            },
+            {
+              "id": "yeast",
+              "label": "Jäsningskaraktär (estrar & fenoler)",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Fruktig/estrig",
+                "Kryddig/nejlika",
+                "Pepprig",
+                "Stall/brett"
+              ]
+            },
+            {
+              "id": "other",
+              "label": "Övrigt / tillsatser / fat",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Frukt/bär",
+                "Kryddor",
+                "Trä/vanilj",
+                "Rök"
+              ]
+            }
+          ]
+        },
+        "flavor": {
+          "notes": [],
+          "items": [
+            {
+              "id": "malt",
+              "label": "Maltsmak & sötma",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Brödig",
+                "Karamell/toffé",
+                "Choklad",
+                "Rostad/bränd"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Humlesmak",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Örtig/kryddig",
+                "Citrus",
+                "Tropisk frukt",
+                "Gräsig"
+              ]
+            },
+            {
+              "id": "yeast",
+              "label": "Jäsningskaraktär",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Fruktestrar",
+                "Torkad frukt",
+                "Fenolisk",
+                "Syrlig"
+              ]
+            },
+            {
+              "id": "finish",
+              "label": "Avslutning / eftersmak",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Torr",
+                "Halvtorr",
+                "Söt",
+                "Lång eftersmak"
+              ]
+            }
+          ]
+        },
+        "bitterness": {
+          "notes": [],
+          "items": [
+            {
+              "id": "level",
+              "label": "Upplevd beska",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Mjuk",
+                "Krispig",
+                "Lång",
+                "Kärv/sträv"
+              ]
+            }
+          ]
+        },
+        "alcohol": {
+          "notes": [],
+          "items": [
+            {
+              "id": "level",
+              "label": "Upplevd alkohol",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Värmande",
+                "Ren",
+                "Spritig",
+                "Lösningsmedel"
+              ]
+            }
+          ]
+        },
+        "mouthfeel": {
+          "notes": [],
+          "items": [
+            {
+              "id": "body",
+              "label": "Kropp / fyllighet",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Vattnig",
+                "Lätt",
+                "Fyllig",
+                "Viskös/oljig"
+              ]
+            },
+            {
+              "id": "carbonation",
+              "label": "Kolsyrenivå",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Mjuk/krämig",
+                "Moussig",
+                "Stickig",
+                "Avslagen"
+              ]
+            },
+            {
+              "id": "texture",
+              "label": "Textur & astringens",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Mjuk/len",
+                "Krispig",
+                "Astringent/sträv",
+                "Söt/kladdig"
+              ]
+            }
+          ]
+        },
+        "balance": {
+          "notes": [],
+          "items": [
+            {
+              "id": "harmony",
+              "label": "Helhetsbalans & drickbarhet",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Maltdominerad",
+                "Humledominerad",
+                "Jästdominerad",
+                "Välbalanserad"
+              ]
+            }
+          ]
+        },
+        "technical": {
+          "notes": [
+            "Markera eventuella bryggtekniska markörer nedan. I fritt läge bedömer du själv om de passar ölet."
+          ],
+          "items": [
+            {
+              "id": "diacetyl",
+              "label": "Diacetyl (smör/smörkola)",
+              "req": null,
+              "target": null,
+              "examples": []
+            },
+            {
+              "id": "dms",
+              "label": "DMS (majs/kokta grönsaker)",
+              "req": null,
+              "target": null,
+              "examples": []
+            },
+            {
+              "id": "oxidation",
+              "label": "Oxidation (papp/sherry/unken)",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Blöt papp",
+                "Sherry/madeira"
+              ]
+            },
+            {
+              "id": "acetaldehyde",
+              "label": "Acetaldehyd (gröna äpplen)",
+              "req": null,
+              "target": null,
+              "examples": []
+            },
+            {
+              "id": "off_phenol",
+              "label": "Klorfenol / medicin / plast",
+              "req": null,
+              "target": null,
+              "examples": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1A",
+      "code": "1A",
+      "name": "Helles",
+      "isBlank": false,
+      "summary": "Ljust, mjukt, rent och maltdominerat bayerskt lageröl med låg beska.",
+      "specs": {
+        "og": "1.044–1.050",
+        "fg": "1.008–1.012",
+        "abv": "4,5–5,2 %",
+        "ibu": "15–24",
+        "ebc": "7–14",
+        "ebcMin": 7,
+        "ebcMax": 14
+      },
+      "background": "De första ljusa lagerölen i Bayern bryggdes på 1890-talet. Färgen inspirerades av böhmisk pilsner, men karaktären står närmare traditionell mörk lager med tydlig maltbetoning och mycket diskret humleprofil. Bör dekoktionsmäskas, jäsas kallt och lagras länge.",
+      "examples": [
+        "Berger Vollbier Hell (5,1 %)",
+        "Stierberger Export Hell (5,0 %)"
+      ],
+      "comparisons": [
+        {
+          "vs": "1B. Export",
+          "text": "Helles är mjukare, något lägre i alkohol (4,5–5,2 % mot 5,0–6,3 %) och tydligt maltdominerad, medan Export ska vara torrare, krispigare och mer balanserad mellan malt och humle."
+        },
+        {
+          "vs": "1G/1H. Pilsner",
+          "text": "Helles har mycket diskret humleprofil och låg beska (IBU 15–24 mot 25–40); fokus ligger på ren, mjuk maltighet snarare än humle."
+        }
+      ],
+      "sections": {
+        "appearance": {
+          "notes": [
+            "Notis (2020-text): Krav på klarhet och skumkrona saknas explicit i 2020 års text. Grundregeln gäller (bör vara blank/klar med stabilt vitt skum)."
+          ],
+          "items": [
+            {
+              "id": "clarity",
+              "label": "Klarhet (grundregel: blank/klar)",
+              "req": "BÖR",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Blank/kristallklar",
+                "Lätt disig"
+              ]
+            },
+            {
+              "id": "foam",
+              "label": "Skumkrona (grundregel: tätt vitt skum)",
+              "req": "BÖR",
+              "target": [
+                3,
+                5
+              ],
+              "examples": [
+                "Tätt vitt skum",
+                "Stabilt"
+              ]
+            }
+          ]
+        },
+        "aroma": {
+          "notes": [],
+          "items": [
+            {
+              "id": "malt",
+              "label": "Gräddig eller brödig malt",
+              "req": "SKA",
+              "target": [
+                3,
+                4
+              ],
+              "examples": [
+                "Gräddig",
+                "Brödig",
+                "Ljus pilsnermalt"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Centraleuropeisk ädelhumle",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": [
+                "Blommig",
+                "Örtig",
+                "Kryddig"
+              ]
+            },
+            {
+              "id": "caramel",
+              "label": "Karamellarom",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": []
+            }
+          ]
+        },
+        "flavor": {
+          "notes": [],
+          "items": [
+            {
+              "id": "malt",
+              "label": "Gräddig eller brödig malt",
+              "req": "SKA",
+              "target": [
+                3,
+                4
+              ],
+              "examples": [
+                "Gräddig",
+                "Brödig",
+                "Mjuk maltighet"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Centraleuropeisk humlesmak",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": [
+                "Örtig",
+                "Blommig"
+              ]
+            },
+            {
+              "id": "caramel",
+              "label": "Karamellsmak",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": []
+            }
+          ]
+        },
+        "bitterness": {
+          "notes": [
+            "Notis (2020-text): Kortbeskrivningen anger 'låg beska', medan smaktexten anger att efterbeska på låg nivå 'får finnas'."
+          ],
+          "items": [
+            {
+              "id": "level",
+              "label": "Efterbeska / humlebeska",
+              "req": "FÅR",
+              "target": [
+                1,
+                2
+              ],
+              "examples": [
+                "Mjuk",
+                "Ren",
+                "Kärv"
+              ]
+            }
+          ]
+        },
+        "alcohol": {
+          "notes": [
+            "Notis (2020-text): Upplevd alkohol nämns inte i 2020 års text. Bör inte vara märkbar i denna styrka."
+          ],
+          "items": [
+            {
+              "id": "level",
+              "label": "Märkbar alkoholton",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": [
+                "Värmande",
+                "Spritig"
+              ]
+            }
+          ]
+        },
+        "mouthfeel": {
+          "notes": [],
+          "items": [
+            {
+              "id": "body",
+              "label": "Kropp (medel)",
+              "req": "SKA",
+              "target": [
+                3,
+                4
+              ],
+              "examples": [
+                "Mjuk maltighet"
+              ]
+            },
+            {
+              "id": "carbonation",
+              "label": "Kolsyra (låg till medel)",
+              "req": "SKA",
+              "target": [
+                2,
+                4
+              ],
+              "examples": [
+                "Mjuk",
+                "Stickig"
+              ]
+            }
+          ]
+        },
+        "balance": {
+          "notes": [],
+          "items": [
+            {
+              "id": "malt_dom",
+              "label": "Maltdominerad, mjuk och ren helhet",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Rent helhetsintryck",
+                "Låg beska i bakgrunden"
+              ]
+            }
+          ]
+        },
+        "technical": {
+          "notes": [
+            "Utöver generell grundregel för felsmaker är ren kalljäsning utan jäsningsbiprodukter helt central för Helles."
+          ],
+          "items": [
+            {
+              "id": "esters",
+              "label": "Fruktestrar",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": [
+                "Päron",
+                "Äpple",
+                "Banan"
+              ]
+            },
+            {
+              "id": "dms",
+              "label": "DMS (majs/kokta grönsaker)",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": []
+            },
+            {
+              "id": "diacetyl",
+              "label": "Diacetyl (smör/smörkola)",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4A",
+      "code": "4A",
+      "name": "Engelsk best bitter",
+      "isBlank": false,
+      "summary": "Komplext maltig brittisk ale med balanserande engelsk humle. Inte så besk som namnet antyder.",
+      "specs": {
+        "og": "1.040–1.046",
+        "fg": "1.006–1.012",
+        "abv": "3,7–4,8 %",
+        "ibu": "20–40",
+        "ebc": "25–35",
+        "ebcMin": 25,
+        "ebcMax": 35
+      },
+      "background": "En Best Bitter definieras främst av sin komplexa maltighet i samspel med brittisk humle. Ofta till sin fördel färsk, gärna som Real Ale med låg kolsyra och källarsval servering.",
+      "examples": [
+        "Fuller's London Pride (4,7 %)",
+        "Adnams Southwold Bitter (4,1 %)",
+        "Goose Island Honkers Ale (4,2 %)"
+      ],
+      "comparisons": [
+        {
+          "vs": "3F. English ordinary bitter",
+          "text": "Best bitter är något starkare (3,7–4,8 % mot 3,4–4,0 %) och präglas av komplex maltighet (fudge, toffé, knäck) i balans med humlen, medan Ordinary bitter har mer framträdande humle och lättare maltstöd."
+        },
+        {
+          "vs": "4B. English strong bitter (ESB)",
+          "text": "Best bitter har lägre alkoholhalt (ESB: 5,5–7,2 %), lättare kropp och något mer återhållen maltighet och fruktighet."
+        }
+      ],
+      "sections": {
+        "appearance": {
+          "notes": [
+            "Notis (2020-text): Klarhet och skumkrona saknas explicit i 2020 års text. Grundregeln gäller (lätt köldgrumling är vanligtvis acceptabelt)."
+          ],
+          "items": [
+            {
+              "id": "clarity",
+              "label": "Klarhet (grundregel: klar/blank)",
+              "req": "BÖR",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Blank",
+                "Lätt köldgrumling"
+              ]
+            },
+            {
+              "id": "foam",
+              "label": "Skumkrona (anpassad till låg CO2)",
+              "req": "BÖR",
+              "target": [
+                2,
+                4
+              ],
+              "examples": [
+                "Tätt/krämigt",
+                "Låg krona"
+              ]
+            }
+          ]
+        },
+        "aroma": {
+          "notes": [],
+          "items": [
+            {
+              "id": "hops",
+              "label": "Engelsk humlearom (blommig, örtkryddig)",
+              "req": "SKA",
+              "target": [
+                3,
+                4
+              ],
+              "examples": [
+                "Blommig",
+                "Örtkryddig",
+                "Jordig"
+              ]
+            },
+            {
+              "id": "malt",
+              "label": "Komplex maltarom",
+              "req": "SKA",
+              "target": [
+                3,
+                4
+              ],
+              "examples": [
+                "Fudge",
+                "Toffé",
+                "Knäck",
+                "Karamell"
+              ]
+            },
+            {
+              "id": "esters",
+              "label": "Fruktestrar",
+              "req": "FÅR",
+              "target": [
+                0,
+                4
+              ],
+              "examples": [
+                "Plommon",
+                "Mörka bär",
+                "Torkad frukt",
+                "Äpple/päron"
+              ]
+            }
+          ]
+        },
+        "flavor": {
+          "notes": [],
+          "items": [
+            {
+              "id": "hops",
+              "label": "Humlesmak (gräsig, örtig, kryddig)",
+              "req": "SKA",
+              "target": [
+                4,
+                5
+              ],
+              "examples": [
+                "Gräsig",
+                "Örtig",
+                "Kryddig"
+              ]
+            },
+            {
+              "id": "malt",
+              "label": "Karamellig & knäckig maltsmak",
+              "req": "SKA",
+              "target": [
+                3,
+                4
+              ],
+              "examples": [
+                "Fudge",
+                "Toffé",
+                "Knäck",
+                "Karamell"
+              ]
+            },
+            {
+              "id": "fruit",
+              "label": "Fruktighet",
+              "req": "BÖR",
+              "target": [
+                2,
+                4
+              ],
+              "examples": [
+                "Mörka bär",
+                "Plommon",
+                "Marmelad/apelsin"
+              ]
+            },
+            {
+              "id": "citrus",
+              "label": "Citrus / pomerans",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": [
+                "Pomerans",
+                "Apelsinskal"
+              ]
+            },
+            {
+              "id": "soapy",
+              "label": "Mjuk tvålighet",
+              "req": "FÅR",
+              "target": [
+                0,
+                1
+              ],
+              "examples": []
+            }
+          ]
+        },
+        "bitterness": {
+          "notes": [],
+          "items": [
+            {
+              "id": "level",
+              "label": "Balanserande beska (medel)",
+              "req": "SKA",
+              "target": [
+                3,
+                4
+              ],
+              "examples": [
+                "Mjuk",
+                "Balanserande",
+                "Kärv"
+              ]
+            }
+          ]
+        },
+        "alcohol": {
+          "notes": [
+            "Notis (2020-text): Nämns inte i underklassen; huvudklass 4 anger samverkan utan dominans."
+          ],
+          "items": [
+            {
+              "id": "level",
+              "label": "Upplevd alkohol",
+              "req": "BÖR INTE",
+              "target": [
+                0,
+                1
+              ],
+              "examples": [
+                "Värmande",
+                "Spritig"
+              ]
+            }
+          ]
+        },
+        "mouthfeel": {
+          "notes": [],
+          "items": [
+            {
+              "id": "body",
+              "label": "Kropp (medel)",
+              "req": "SKA",
+              "target": [
+                3,
+                4
+              ],
+              "examples": [
+                "Mjuk",
+                "Fyllig"
+              ]
+            },
+            {
+              "id": "carbonation",
+              "label": "Kolsyra (låg)",
+              "req": "SKA",
+              "target": [
+                1,
+                2
+              ],
+              "examples": [
+                "Mjuk/pub-känsla",
+                "För stickig"
+              ]
+            }
+          ]
+        },
+        "balance": {
+          "notes": [],
+          "items": [
+            {
+              "id": "harmony",
+              "label": "Samspel mellan komplex malt och engelsk humle",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Malt & humle i balans",
+                "Inte överbesk"
+              ]
+            }
+          ]
+        },
+        "technical": {
+          "notes": [
+            "Undantag från grundregeln: Mycket låg diacetyl tillåts i smaken. Fenoler/kryddiga jästtoner är otillåtna (ärvt från huvudklass 4)."
+          ],
+          "items": [
+            {
+              "id": "diacetyl",
+              "label": "Diacetyl i smak (undantag: mycket låg)",
+              "req": "FÅR",
+              "target": [
+                0,
+                1
+              ],
+              "examples": [
+                "Lätt smörkola"
+              ]
+            },
+            {
+              "id": "phenols",
+              "label": "Fenoler / kryddiga jästtoner",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": [
+                "Nejlika",
+                "Peppar",
+                "Plast/medicin"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8C",
+      "code": "8C",
+      "name": "Imperial porter",
+      "isBlank": false,
+      "summary": "Kraftig, fyllig, maltigt söt och alkoholvärmande mörk porter (oftast underjäst) utan brända toner.",
+      "specs": {
+        "og": "≥ 1.064",
+        "fg": "1.015–1.030",
+        "abv": "≥ 6,3 %",
+        "ibu": "35–65",
+        "ebc": "60–100",
+        "ebcMin": 60,
+        "ebcMax": 100
+      },
+      "background": "Oftast underjäst (baltisk porter-tradition runt Östersjön), men överjästa varianter förekommer. Utvecklas ofta positivt med lagring. Obs: Saknar kortfattad karaktärsbeskrivning i 2020 års dokument.",
+      "examples": [
+        "Aldaris Porteris (6,8 %)",
+        "Black Boss Porter (9,4 %)",
+        "Ceres Royal Stout (7,7 %)"
+      ],
+      "comparisons": [
+        {
+          "vs": "8D. Imperial stout",
+          "text": "Imperial porter får inte vara kolsvart och ska sakna brända och syrliga toner. Den har lägre beska (IBU 35–65 mot 50–90), mjukare karamell-/lakritsprofil och är oftast underjäst."
+        },
+        {
+          "vs": "7D. Porter",
+          "text": "Betydligt starkare (ABV ≥ 6,3 % mot 5,0–6,2 %) med tydlig till kraftig alkoholton och starkvinsinslag i aromen."
+        }
+      ],
+      "sections": {
+        "appearance": {
+          "notes": [
+            "Tydlig gräns mot Imperial stout: färgen får inte vara kolsvart."
+          ],
+          "items": [
+            {
+              "id": "not_black",
+              "label": "Kolsvart nyans",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": []
+            },
+            {
+              "id": "foam",
+              "label": "Tjockt skum",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Tjockt/tätt",
+                "Beige/brunt skum"
+              ]
+            }
+          ]
+        },
+        "aroma": {
+          "notes": [],
+          "items": [
+            {
+              "id": "malt",
+              "label": "Maltig doft (karamell, kola, nötter, lakrits)",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Karamell",
+                "Bränt socker",
+                "Kola",
+                "Nötter",
+                "Lakrits"
+              ]
+            },
+            {
+              "id": "esters",
+              "label": "Fruktestrar",
+              "req": "SKA",
+              "target": [
+                3,
+                5
+              ],
+              "examples": [
+                "Torkad frukt",
+                "Plommon",
+                "Russin"
+              ]
+            },
+            {
+              "id": "burnt",
+              "label": "Brända eller syrliga toner",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": [
+                "Bränd malt",
+                "Rostad syrlighet"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Humlearom",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": []
+            }
+          ]
+        },
+        "flavor": {
+          "notes": [],
+          "items": [
+            {
+              "id": "malt",
+              "label": "Fyllig sötma med malt & karamell",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Karamell",
+                "Fyllig maltsötma"
+              ]
+            },
+            {
+              "id": "dried_fruit",
+              "label": "Torkad frukt, sirap & lakrits",
+              "req": "BÖR",
+              "target": [
+                3,
+                5
+              ],
+              "examples": [
+                "Torkad frukt",
+                "Sirap",
+                "Lakrits"
+              ]
+            },
+            {
+              "id": "coffee_choc",
+              "label": "Milda toner av kaffe & choklad",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": [
+                "Mild kaffe",
+                "Mjölkchoklad"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Smakhumle",
+              "req": "FÅR",
+              "target": [
+                0,
+                3
+              ],
+              "examples": []
+            },
+            {
+              "id": "burnt",
+              "label": "Brända toner",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": []
+            }
+          ]
+        },
+        "bitterness": {
+          "notes": [],
+          "items": [
+            {
+              "id": "level",
+              "label": "Balanserad beska",
+              "req": "SKA",
+              "target": [
+                3,
+                4
+              ],
+              "examples": [
+                "Mjuk",
+                "Balanserande"
+              ]
+            }
+          ]
+        },
+        "alcohol": {
+          "notes": [],
+          "items": [
+            {
+              "id": "aroma_alc",
+              "label": "Alkoholton i arom (ofta starkvinsinslag)",
+              "req": "SKA",
+              "target": [
+                4,
+                5
+              ],
+              "examples": [
+                "Starkvin/portvin",
+                "Sherry"
+              ]
+            },
+            {
+              "id": "flavor_alc",
+              "label": "Värmande alkohol i smak",
+              "req": "BÖR",
+              "target": [
+                3,
+                5
+              ],
+              "examples": [
+                "Värmande",
+                "Spritig/skarp"
+              ]
+            }
+          ]
+        },
+        "mouthfeel": {
+          "notes": [
+            "Notis (2020-text): Kolsyrenivå saknas helt i 2020 års typdefinition."
+          ],
+          "items": [
+            {
+              "id": "body",
+              "label": "Stor och fyllig kropp",
+              "req": "SKA",
+              "target": [
+                5,
+                6
+              ],
+              "examples": [
+                "Fyllig",
+                "Len/mjuk"
+              ]
+            },
+            {
+              "id": "carbonation",
+              "label": "Kolsyrenivå (ej angiven i 2020-text)",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Låg",
+                "Medel",
+                "Mjuk"
+              ]
+            }
+          ]
+        },
+        "balance": {
+          "notes": [],
+          "items": [
+            {
+              "id": "harmony",
+              "label": "Fyllig sötma balanserad av beska och värmande alkohol",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Ej bränd",
+                "Harmonisk"
+              ]
+            }
+          ]
+        },
+        "technical": {
+          "notes": [
+            "Notis (konflikt/troligt fel i 2020-text): 2020 års definition anger 'DMS från märkbar till tydlig' i aromen – bör granskas och troligen revideras."
+          ],
+          "items": [
+            {
+              "id": "diacetyl",
+              "label": "Diacetyl i smak (ingen till lite)",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": []
+            },
+            {
+              "id": "dms",
+              "label": "DMS i arom (2020-text anger märkbar–tydlig!)",
+              "req": "FÅR",
+              "target": [
+                0,
+                3
+              ],
+              "examples": [
+                "Majs",
+                "Kokta grönsaker"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8D",
+      "code": "8D",
+      "name": "Imperial stout",
+      "isBlank": false,
+      "summary": "Mycket kraftig, mörk, rostad och komplex stout med kaffe, bitter choklad, fruktestrar och tydlig beska.",
+      "specs": {
+        "og": "≥ 1.070",
+        "fg": "1.014–1.028",
+        "abv": "≥ 7,0 %",
+        "ibu": "50–90",
+        "ebc": "≥ 90",
+        "ebcMin": 90,
+        "ebcMax": 140
+      },
+      "background": "Utvecklas ofta positivt med lagring, där fruktestrarna övergår allt mer mot konserverade körsbär och vinösa toner. Obs: Saknar kortfattad karaktärsbeskrivning och tydlig alkoholspecifikation i 2020 års text.",
+      "examples": [
+        "Samuel Smith Imperial Stout (7,0 %)",
+        "Slottskällans Imperial Stout (9,0 %)",
+        "Brooklyn Black Chocolate Stout (8,7 %)"
+      ],
+      "comparisons": [
+        {
+          "vs": "8C. Imperial porter",
+          "text": "Imperial stout är mörkare (ofta svart), har tydligt rostade och brända toner (kaffe, krut, bitter choklad), högre beska (IBU 50–90 mot 35–65) och tillåter både humlearom och högre rostad syrlighet."
+        },
+        {
+          "vs": "8A. Foreign stout",
+          "text": "Imperial stout är generellt starkare (ABV ≥ 7,0 % med större kropp), rikare på choklad och vinösa fruktestrar, medan Foreign stout ska vara torrare och aldrig söt och chokladig."
+        }
+      ],
+      "sections": {
+        "appearance": {
+          "notes": [
+            "Undantag från grundregeln: Liten skumkrona är okej på grund av hög alkoholhalt."
+          ],
+          "items": [
+            {
+              "id": "foam",
+              "label": "Skumkrona (liten skumkrona tillåten)",
+              "req": "FÅR",
+              "target": [
+                1,
+                5
+              ],
+              "examples": [
+                "Liten krona",
+                "Tätt brunt skum"
+              ]
+            }
+          ]
+        },
+        "aroma": {
+          "notes": [],
+          "items": [
+            {
+              "id": "roast",
+              "label": "Rostade kaffelika toner & choklad",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Kaffe",
+                "Mörk choklad",
+                "Rostad malt"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Humlearom",
+              "req": "FÅR",
+              "target": [
+                0,
+                4
+              ],
+              "examples": [
+                "Örtig/brittisk",
+                "Citrus/amerikansk"
+              ]
+            },
+            {
+              "id": "fruit",
+              "label": "Vinösa, fruktiga toner",
+              "req": "BÖR",
+              "target": [
+                3,
+                5
+              ],
+              "examples": [
+                "Konserverade körsbär",
+                "Plommon",
+                "Vinös"
+              ]
+            }
+          ]
+        },
+        "flavor": {
+          "notes": [],
+          "items": [
+            {
+              "id": "roast",
+              "label": "Rostad malt (bränd & chokladig)",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Kaffe/cappuccino",
+                "Lakrits",
+                "Krut",
+                "Bitter choklad"
+              ]
+            },
+            {
+              "id": "roast_acid",
+              "label": "Rostad syrlighet (måttlig, ej dominerande)",
+              "req": "BÖR",
+              "target": [
+                1,
+                3
+              ],
+              "examples": [
+                "Måttlig rostad syra",
+                "För skarp/sur"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Humlesmak (låg till tydlig)",
+              "req": "FÅR",
+              "target": [
+                2,
+                4
+              ],
+              "examples": []
+            },
+            {
+              "id": "esters",
+              "label": "Fruktestrar (lagrat: konserverade körsbär)",
+              "req": "BÖR",
+              "target": [
+                3,
+                5
+              ],
+              "examples": [
+                "Konserverade körsbär",
+                "Torkad frukt",
+                "Mörka bär"
+              ]
+            }
+          ]
+        },
+        "bitterness": {
+          "notes": [],
+          "items": [
+            {
+              "id": "level",
+              "label": "Beska (måttlig till mycket hög i mörkare varianter)",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Balanserad",
+                "Bestämd humling",
+                "Kärv"
+              ]
+            }
+          ]
+        },
+        "alcohol": {
+          "notes": [
+            "Notis (2020-text): Upplevd alkohol beskrivs inte i 2020 års text trots ABV ≥ 7,0 %."
+          ],
+          "items": [
+            {
+              "id": "level",
+              "label": "Upplevd alkohol (ej angiven i 2020-text)",
+              "req": null,
+              "target": null,
+              "examples": [
+                "Värmande",
+                "Spritig"
+              ]
+            }
+          ]
+        },
+        "mouthfeel": {
+          "notes": [
+            "Undantag: Låg koldioxidhalt är okej."
+          ],
+          "items": [
+            {
+              "id": "body",
+              "label": "Stor kropp",
+              "req": "SKA",
+              "target": [
+                5,
+                6
+              ],
+              "examples": [
+                "Fyllig",
+                "Viskös/oljig"
+              ]
+            },
+            {
+              "id": "carbonation",
+              "label": "Kolsyra (låg halt okej)",
+              "req": "FÅR",
+              "target": [
+                1,
+                4
+              ],
+              "examples": [
+                "Låg",
+                "Mjuk"
+              ]
+            }
+          ]
+        },
+        "balance": {
+          "notes": [],
+          "items": [
+            {
+              "id": "harmony",
+              "label": "Rostad/chokladig fyllighet i balans med bestämd humling",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Syrlighet/bitterhet ej dominerande"
+              ]
+            }
+          ]
+        },
+        "technical": {
+          "notes": [
+            "Undantag: Ingen eller endast lite diacetyl tillåts."
+          ],
+          "items": [
+            {
+              "id": "diacetyl",
+              "label": "Diacetyl (ingen till lite)",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9D",
+      "code": "9D",
+      "name": "Ljus stark belgisk ale",
+      "isBlank": false,
+      "summary": "Ljus, stark, lätt fenolisk belgisk ale med kraftigt skum som ANTINGEN är lätt och torr ELLER tung och söt.",
+      "specs": {
+        "og": "≥ 1.067",
+        "fg": "1.006–1.016",
+        "abv": "7,0–13,0 %",
+        "ibu": "20–45",
+        "ebc": "7–30",
+        "ebcMin": 7,
+        "ebcMax": 30
+      },
+      "tracks": [
+        {
+          "id": "A",
+          "label": "Spår A: Lätt & torr (t.ex. Duvel)"
+        },
+        {
+          "id": "B",
+          "label": "Spår B: Tung & söt (t.ex. Kasteelbier Blonde)"
+        }
+      ],
+      "background": "En bred grupp som omfattar både torra, lätta och tunga, söta ljusa starka belgare. Skiljer sig från Tripel genom färre smakkomponenter och att den får vara söt.",
+      "examples": [
+        "Duvel",
+        "Delirium Tremens",
+        "Kasteelbier Blonde",
+        "Brigand",
+        "Judas",
+        "Kwak"
+      ],
+      "comparisons": [
+        {
+          "vs": "9C. Tripel",
+          "text": "Ljus stark belgisk ale har en enklare smakbild med färre komponenter än Tripel, och tillåts vara söt (Spår B) samt ha lätt spritighet och låg nivå lösningsmedel – vilket aldrig är tillåtet i Tripel."
+        },
+        {
+          "vs": "9B. Blonde",
+          "text": "Betydligt starkare (7,0–13,0 % mot 5,5–7,0 %) och mer utpräglad i både estrar och alkoholkaraktär."
+        }
+      ],
+      "sections": {
+        "appearance": {
+          "notes": [
+            "Köldgrumling är tillåten."
+          ],
+          "items": [
+            {
+              "id": "foam",
+              "label": "Kraftigt skum",
+              "req": "SKA",
+              "target": [
+                5,
+                6
+              ],
+              "examples": [
+                "Kraftigt",
+                "Moussigt"
+              ]
+            },
+            {
+              "id": "clarity",
+              "label": "Köldgrumling",
+              "req": "FÅR",
+              "target": [
+                0,
+                3
+              ],
+              "examples": [
+                "Blank",
+                "Köldgrumling"
+              ]
+            }
+          ]
+        },
+        "aroma": {
+          "notes": [],
+          "items": [
+            {
+              "id": "phenols",
+              "label": "Fenoler (låg till medelhög)",
+              "req": "SKA",
+              "target": [
+                2,
+                4
+              ],
+              "examples": [
+                "Pepprig",
+                "Kryddig",
+                "Nejlika"
+              ]
+            },
+            {
+              "id": "esters",
+              "label": "Fruktigt estrig",
+              "req": "BÖR",
+              "target": [
+                3,
+                5
+              ],
+              "examples": [
+                "Banan",
+                "Äpple",
+                "Päron",
+                "Persika",
+                "Tropisk frukt",
+                "Smågodis"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Humledoft (låg)",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": [
+                "Blommig",
+                "Kryddig"
+              ]
+            }
+          ]
+        },
+        "flavor": {
+          "notes": [],
+          "items": [
+            {
+              "id": "esters_phenols",
+              "label": "Tydliga (ej överväldigande) estrar & fenoler",
+              "req": "SKA",
+              "target": [
+                4,
+                5
+              ],
+              "examples": [
+                "Fruktestrar",
+                "Kryddiga fenoler"
+              ]
+            },
+            {
+              "id": "hops",
+              "label": "Humlesmak (låg)",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": []
+            },
+            {
+              "id": "sweetness_A",
+              "label": "Restsötma (Spår A: ska vara torr)",
+              "req": "BÖR INTE",
+              "target": [
+                0,
+                1
+              ],
+              "track": "A",
+              "examples": [
+                "Torr avslutning"
+              ]
+            },
+            {
+              "id": "sweetness_B",
+              "label": "Maltig restsötma (Spår B: söt variant)",
+              "req": "SKA",
+              "target": [
+                3,
+                5
+              ],
+              "track": "B",
+              "examples": [
+                "Tydlig restsötma"
+              ]
+            }
+          ]
+        },
+        "bitterness": {
+          "notes": [],
+          "items": [
+            {
+              "id": "level",
+              "label": "Beska (låg till medelhög)",
+              "req": "SKA",
+              "target": [
+                2,
+                4
+              ],
+              "examples": [
+                "Mjuk",
+                "Torr"
+              ]
+            }
+          ]
+        },
+        "alcohol": {
+          "notes": [],
+          "items": [
+            {
+              "id": "aroma_alc",
+              "label": "Tydlig alkoholton i arom",
+              "req": "FÅR",
+              "target": [
+                0,
+                4
+              ],
+              "examples": []
+            },
+            {
+              "id": "flavor_alc",
+              "label": "Viss sötma & spritighet (särskilt i starkare ex.)",
+              "req": "FÅR",
+              "target": [
+                0,
+                4
+              ],
+              "examples": [
+                "Värmande",
+                "Lätt spritig",
+                "Alkoholsötma"
+              ]
+            }
+          ]
+        },
+        "mouthfeel": {
+          "notes": [
+            "Notis (2020-text): Kortbeskrivningen anger 'tung och söt' för ena spåret, medan munkänslan bara anger 'lätt till medium kropp'."
+          ],
+          "items": [
+            {
+              "id": "carbonation",
+              "label": "Kraftig kolsyra",
+              "req": "BÖR",
+              "target": [
+                5,
+                6
+              ],
+              "examples": [
+                "Moussig",
+                "Livlig"
+              ]
+            },
+            {
+              "id": "body_A",
+              "label": "Lätt kropp (Spår A)",
+              "req": "SKA",
+              "target": [
+                1,
+                2
+              ],
+              "track": "A",
+              "examples": [
+                "Lättdrucken",
+                "Torr"
+              ]
+            },
+            {
+              "id": "body_B",
+              "label": "Medel till fyllig kropp (Spår B)",
+              "req": "SKA",
+              "target": [
+                4,
+                5
+              ],
+              "track": "B",
+              "examples": [
+                "Tung/fyllig"
+              ]
+            }
+          ]
+        },
+        "balance": {
+          "notes": [
+            "Välj Spår A eller Spår B överst (eller nedan) för att bedöma ölet konsekvent utifrån dess inriktning."
+          ],
+          "items": [
+            {
+              "id": "harmony",
+              "label": "Konsekvent profil (lätt & torr ELLER tung & söt)",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Enklare smakbild än Tripel"
+              ]
+            }
+          ]
+        },
+        "technical": {
+          "notes": [
+            "Undantag från grundregeln: Låga nivåer av lösningsmedel tillåts. Övriga felsmaker (diacetyl/DMS) nämns inte i 2020-texten och följer grundregeln."
+          ],
+          "items": [
+            {
+              "id": "solvent",
+              "label": "Toner av lösningsmedel (undantag: låg nivå)",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": [
+                "Lätt aceton/estrig alkohol"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "10A",
+      "code": "10A",
+      "name": "Lambik",
+      "isBlank": false,
+      "summary": "Spontanjäst (eller blandjäst), syrligt, torrt och komplext öl med stalltoner, utan färsk humlekaraktär.",
+      "specs": {
+        "og": "1.040–1.056",
+        "fg": "1.000–1.008",
+        "abv": "4,0–6,5 %",
+        "ibu": "Ej tillämpbart (oxiderad humle)",
+        "ebc": "8–25",
+        "ebcMin": 8,
+        "ebcMax": 25
+      },
+      "tracks": [
+        {
+          "id": "ung",
+          "label": "Variant: Ung lambik (friskt syrlig, äppelcider/rabarber)"
+        },
+        {
+          "id": "lagrad",
+          "label": "Variant: Lagrad lambik (vinös, moget fruktig)"
+        }
+      ],
+      "background": "Bryggs på kornmalt och 30–40 % omältat vete samt långtidsoxiderad humle som tappat sin bitterhet. Jäses i ett eller flera år med Saccharomyces, Brettanomyces och mjölksyrabakterier.",
+      "examples": [
+        "Cantillon Grand Cru Bruocsella"
+      ],
+      "comparisons": [
+        {
+          "vs": "10B. Gueze",
+          "text": "Gueze är en blandning av ung och lagrad lambik som flaskjästs till kraftig kolsyra och moussigt vitt skum ('ölets champagne'), medan lambik har mycket låg till medel kolsyra."
+        },
+        {
+          "vs": "10E. Berliner weisse",
+          "text": "Lambik har tydliga stall-, kompost- och trätoner samt högre alkohol (4,0–6,5 % mot 2,5–3,8 %), medan Berliner weisse domineras av ren mjölksyra och mycket hög kolsyra."
+        }
+      ],
+      "sections": {
+        "appearance": {
+          "notes": [
+            "Överrider grundregeln för klarhet: ofta disig.",
+            "Notis (2020-text): Skumkrona nämns inte (stilla/lågt kolsyrad lambik har ofta mycket litet skum)."
+          ],
+          "items": [
+            {
+              "id": "haze",
+              "label": "Disighet (ofta disig)",
+              "req": "FÅR",
+              "target": [
+                0,
+                5
+              ],
+              "examples": [
+                "Disig",
+                "Klar"
+              ]
+            },
+            {
+              "id": "foam",
+              "label": "Skumkrona (ej angiven i 2020-text)",
+              "req": "FÅR",
+              "target": [
+                0,
+                3
+              ],
+              "examples": [
+                "Litet/obefintligt skum",
+                "Lätt skumring"
+              ]
+            }
+          ]
+        },
+        "aroma": {
+          "notes": [],
+          "items": [
+            {
+              "id": "sour_barnyard",
+              "label": "Friskt syrlig med stall & kompost",
+              "req": "SKA",
+              "target": [
+                4,
+                5
+              ],
+              "examples": [
+                "Stall",
+                "Kompost",
+                "Frisk mjölksyra"
+              ]
+            },
+            {
+              "id": "nuances",
+              "label": "Komplexa nyanser",
+              "req": "FÅR",
+              "target": [
+                0,
+                4
+              ],
+              "examples": [
+                "Grapefrukt",
+                "Rabarber",
+                "Moget äpple",
+                "Trä",
+                "Jord",
+                "Getost"
+              ]
+            },
+            {
+              "id": "aged_aroma",
+              "label": "Vinös & moget fruktig (vid lagring)",
+              "req": "BÖR",
+              "target": [
+                3,
+                5
+              ],
+              "track": "lagrad",
+              "examples": [
+                "Vinös",
+                "Moget fruktig"
+              ]
+            },
+            {
+              "id": "sharp_sour",
+              "label": "Stickigt sur arom",
+              "req": "BÖR INTE",
+              "target": [
+                0,
+                1
+              ],
+              "examples": [
+                "Vinägerstick"
+              ]
+            },
+            {
+              "id": "fresh_hops",
+              "label": "Doft av färsk humle",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": []
+            }
+          ]
+        },
+        "flavor": {
+          "notes": [],
+          "items": [
+            {
+              "id": "sour_barnyard",
+              "label": "Torr och syrlig med stalltoner",
+              "req": "SKA",
+              "target": [
+                4,
+                5
+              ],
+              "examples": [
+                "Torr syra",
+                "Stalltoner"
+              ]
+            },
+            {
+              "id": "young_flavor",
+              "label": "Äppelcider, grapefrukt eller rabarber (ung)",
+              "req": "BÖR",
+              "target": [
+                3,
+                5
+              ],
+              "track": "ung",
+              "examples": [
+                "Äppelcider",
+                "Grapefrukt",
+                "Rabarber"
+              ]
+            },
+            {
+              "id": "aged_flavor",
+              "label": "Vinös och moget fruktig (lagrad)",
+              "req": "BÖR",
+              "target": [
+                3,
+                5
+              ],
+              "track": "lagrad",
+              "examples": [
+                "Vinös",
+                "Moget fruktig"
+              ]
+            },
+            {
+              "id": "woody",
+              "label": "Träiga toner (från oxiderad humle/fat)",
+              "req": "FÅR",
+              "target": [
+                0,
+                3
+              ],
+              "examples": [
+                "Ek/trä",
+                "Lätt strävhet"
+              ]
+            }
+          ]
+        },
+        "bitterness": {
+          "notes": [
+            "IBU är ej tillämpbart (oxiderad humle). Träiga toner + syra kan dock upplevas som en lätt beska."
+          ],
+          "items": [
+            {
+              "id": "conv_bitterness",
+              "label": "Konventionell humlebeska (obetydlig)",
+              "req": "SKA",
+              "target": [
+                0,
+                1
+              ],
+              "examples": [
+                "Obetydlig",
+                "Träig känsla ihop med syra"
+              ]
+            }
+          ]
+        },
+        "alcohol": {
+          "notes": [
+            "Notis (2020-text): Upplevd alkohol nämns inte i 2020 års text."
+          ],
+          "items": [
+            {
+              "id": "level",
+              "label": "Spritig / framträdande alkohol",
+              "req": "BÖR INTE",
+              "target": [
+                0,
+                1
+              ],
+              "examples": []
+            }
+          ]
+        },
+        "mouthfeel": {
+          "notes": [
+            "Notis (2020-text): Kropp nämns inte uttryckligen (vanligen lätt till medel)."
+          ],
+          "items": [
+            {
+              "id": "dry_sour",
+              "label": "Syrlig och torr munkänsla",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Torr",
+                "Friskt syrlig"
+              ]
+            },
+            {
+              "id": "carbonation",
+              "label": "Kolsyra (mycket låg till medel)",
+              "req": "SKA",
+              "target": [
+                1,
+                4
+              ],
+              "examples": [
+                "Stilla/mycket låg",
+                "Låg till medel"
+              ]
+            }
+          ]
+        },
+        "balance": {
+          "notes": [],
+          "items": [
+            {
+              "id": "harmony",
+              "label": "Komplex balans mellan syra, stalltoner och torrhet",
+              "req": "SKA",
+              "target": [
+                4,
+                6
+              ],
+              "examples": [
+                "Inte vinägerhård"
+              ]
+            }
+          ]
+        },
+        "technical": {
+          "notes": [
+            "Överrider grundregeln: mjölksyra och Brettanomyces/stall är obligatoriska; förnimbar ättiksyra tillåts. Diacetyl är fortsatt förbjudet."
+          ],
+          "items": [
+            {
+              "id": "acetic",
+              "label": "Ättiksyra (förnimbar nivå tillåten)",
+              "req": "FÅR",
+              "target": [
+                0,
+                2
+              ],
+              "examples": [
+                "Förnimbar ättika"
+              ]
+            },
+            {
+              "id": "harsh_vinegar",
+              "label": "Vinägeraktigt hård/stickig syra",
+              "req": "BÖR INTE",
+              "target": [
+                0,
+                1
+              ],
+              "examples": []
+            },
+            {
+              "id": "diacetyl",
+              "label": "Diacetyl / smörkola",
+              "req": "SKA INTE",
+              "target": [
+                0,
+                0
+              ],
+              "examples": []
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
